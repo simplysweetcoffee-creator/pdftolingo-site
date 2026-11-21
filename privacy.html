@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — PDFToLingo</title>
+  <style>
+    :root { --bg: #F5EDE1; --paper: #FFFAF2; --text: #182C25; --muted: #5E655A; --accent: #154C3B; --line: #CFC2AD; --gold: #9A7135; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding-bottom: 20px; border-bottom: 1px solid var(--line); }
+    .brand { font-family: Georgia, serif; font-size: 22px; font-weight: 700; color: var(--text); text-decoration: none; }
+    nav { display: flex; gap: 18px; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; font-size: 15px; }
+    h1, h2 { font-family: Georgia, serif; }
+    h1 { font-size: 34px; margin: 28px 0 8px; }
+    h2 { font-size: 21px; margin: 26px 0 8px; color: var(--accent); }
+    .card { background: var(--paper); border: 1px solid var(--line); border-radius: 20px; padding: 26px; margin-top: 20px; }
+    p, li { color: var(--muted); font-size: 15px; }
+    .summary { border-left: 3px solid var(--gold); padding-left: 14px; color: var(--text); font-weight: 500; }
+    footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">PDFToLingo</a>
+      <nav>
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support &amp; FAQ</a>
+      </nav>
+    </header>
+
+    <h1>Privacy Policy</h1>
+    <p>Effective date: November 21, 2026</p>
+
+    <div class="card">
+      <p class="summary">PDFToLingo does not collect, transmit, store, sell, or share any personal data, documents, images, or usage analytics. All translation and text recognition occur 100% locally on your iPhone.</p>
+
+      <h2>1. Data We Collect</h2>
+      <p><strong>None.</strong> PDFToLingo has no user accounts, no remote servers, no third-party analytics SDKs, and no advertising networks.</p>
+
+      <h2>2. On-Device Document &amp; Translation Processing</h2>
+      <ul>
+        <li><strong>Documents &amp; Images:</strong> Files you import (Word .docx, PDF, or images) are copied into your app’s private local iOS storage sandbox and never leave your device unless you explicitly choose to share or export them via the iOS Share sheet.</li>
+        <li><strong>Translation &amp; OCR:</strong> Translations run locally via Apple’s system <em>Translation</em> framework, and text recognition runs locally via Apple’s <em>Vision</em> framework. Optional language-pack downloads are handled directly by iOS.</li>
+        <li><strong>Deleting Your Data:</strong> You can delete any document or exported file inside the app at any time, or remove all local files by deleting the app from your iPhone.</li>
+      </ul>
+
+      <h2>3. Permissions</h2>
+      <ul>
+        <li><strong>Camera:</strong> Requested only when you tap <em>Scan document</em> or <em>Capture a page</em>. Photos are stored locally on your iPhone and are never uploaded.</li>
+        <li><strong>Photos Picker &amp; Files:</strong> Selected via Apple’s system pickers (<code>PHPickerViewController</code> and Files picker), granting PDFToLingo access only to the specific files you choose.</li>
+      </ul>
+
+      <h2>4. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please visit our <a href="support.html">Support page</a>.</p>
+    </div>
+
+    <footer>
+      <a href="index.html">Back to PDFToLingo Overview</a>
+    </footer>
+  </div>
+</body>
+</html>
